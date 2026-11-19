@@ -1,6 +1,6 @@
 # islamic-app-legal
 
-Rehber'in herkese açık yasal sayfaları (GitHub Pages).
+İhya'nın herkese açık yasal sayfaları (GitHub Pages).
 
 - Gizlilik Politikası (TR): gizlilik.html
 - Privacy Policy (EN): privacy.html
